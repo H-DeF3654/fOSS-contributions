@@ -86,17 +86,15 @@ At the bottom, you can see that the commit has been created.
 
 ## Push changes to github
 
-Click on File->Options and sign-in to Github.com. Type in your Github username and password.
+If GitHub Desktop asks you to sign in before publishing, choose `Sign in to GitHub.com` and complete the browser-based sign-in flow.
 
-<img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/dt1-sign-in.png" alt="log-in to Github" />
-
-Click the `Publish` button on the top right.
+After you're signed in, return to GitHub Desktop and click the `Publish branch` button on the top right.
 
 <img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/dt1-publish1.png" alt="push your changes" />
 
 ## Submit your changes for review
 
-If you go to your repository on github, you'll see `Compare & pull request` button. click on that button.
+If you go to your repository on GitHub, you'll see the `Compare & pull request` button. Click on that button.
 
 <img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/compare-and-pull.png" alt="create a pull request" />
 
@@ -104,7 +102,7 @@ Now submit the pull request.
 
 <img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/submit-pull-request.png" alt="submit pull request" />
 
-Soon I'll be merging all your changes into the master branch of this project. You will get a notification email once the changes have been merged.
+Soon I'll be merging all your changes into the main branch of this project. You will get a notification email once the changes have been merged.
 
 ## Where to go from here?
 
