@@ -86,11 +86,9 @@ At the bottom, you can see that the commit has been created.
 
 ## Push changes to github
 
-Click on File->Options and sign-in to Github.com. Type in your Github username and password.
+If GitHub Desktop asks you to sign in before publishing, choose `Sign in to GitHub.com` and complete the browser-based sign-in flow.
 
-<img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/dt1-sign-in.png" alt="log-in to Github" />
-
-Click the `Publish` button on the top right.
+After you're signed in, return to GitHub Desktop and click the `Publish branch` button on the top right.
 
 <img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/dt1-publish1.png" alt="push your changes" />
 
